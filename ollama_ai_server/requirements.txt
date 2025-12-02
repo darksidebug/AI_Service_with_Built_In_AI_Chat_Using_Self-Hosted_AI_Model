@@ -1,3 +1,15 @@
 fastapi
 uvicorn[standard]
 requests
+beautifulsoup4
+httpx
+pdfplumber
+python-docx
+openpyxl
+pillow
+paddlepaddle
+paddleocr
+pytesseract
+markdown
+opencv-python
+python-multipart
